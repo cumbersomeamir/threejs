@@ -1,0 +1,24 @@
+{
+  "name": "threejs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "render:galaxy": "node scripts/render.mjs --scene galaxy --seconds 10 --fps 30 --width 1080 --height 1920",
+    "render:bigbang": "node scripts/render.mjs --scene bigbang --seconds 10 --fps 30 --width 1080 --height 1920",
+    "render:dna": "node scripts/render.mjs --scene dna --seconds 10 --fps 30 --width 1080 --height 1920",
+    "render:evolution": "node scripts/render.mjs --scene evolution --seconds 10 --fps 30 --width 1080 --height 1920"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "puppeteer": "^24.34.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  }
+}
